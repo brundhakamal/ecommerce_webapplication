@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>forgot_pswd</title>
 <style>
 body{
 background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA5WkbWL9Q2Cud2ZjU1pCYJDTswyWjccnULA&s");

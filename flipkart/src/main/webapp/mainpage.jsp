@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Main_page</title>
 <style>
 body{
 	background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS025X5XS7AfayyyH9-pzV2g89kHr2YtoJWqA&s");

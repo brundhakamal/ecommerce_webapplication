@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>cus_signup</title>
 <style>
 body{
 background-image: url("https://image.slidesdocs.com/responsive-images/docs/introducing-blue-technology-the-next-evolution-of-intelligent-artificial-intelligence-and-sensing-technology-page-border-background-word-template_487f8167c0__1131_1600.jpg");

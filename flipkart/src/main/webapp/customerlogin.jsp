@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>cus_login</title>
 <style>
 body{
 background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2x8zwQuEzdr0Hx0W8K9aLA0IbyCOZNLFMnw&s");

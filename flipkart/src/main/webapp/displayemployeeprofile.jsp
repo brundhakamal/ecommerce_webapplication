@@ -5,7 +5,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>profile_details</title>
 <style>
 #loginfirst{
 padding:20px;
